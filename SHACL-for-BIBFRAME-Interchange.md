@@ -140,7 +140,7 @@ print(result_graph.serialize(format='turtle'))
 
 Our title_graph failed validation because the bf:subtitle object was a URI instead of a Literal value.
 
-## Fourth Validation
+### Fourth Validation
 Let us fix our title_graph so it passes validation while still having a bf:subtitle:
 
 ```python
