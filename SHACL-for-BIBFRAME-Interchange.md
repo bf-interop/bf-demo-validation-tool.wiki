@@ -139,3 +139,13 @@ print(result_graph.serialize(format='turtle'))
 ```
 
 Our title_graph failed validation because the bf:subtitle object was a URI instead of a Literal value.
+
+## Fourth Validation
+Let us fix our title_graph so it passes validation while still having a bf:subtitle:
+
+```python
+title_graph.remove((title_bnode, BF.subtitle, rdflib.URIRef("http://example.edu/2345676")))
+title_graph.add((title_bnode, BF.subtitle, rdflib.Literal("an understatement")))
+conforms, result_graph, results_text = pyshacl.validate(title_graph, shacl_graph=title_shacl)
+conforms
+```
