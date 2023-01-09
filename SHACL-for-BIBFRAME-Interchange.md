@@ -5,7 +5,8 @@ The W3C Shapes Constraint Language, or [SHACL](https://www.w3.org/TR/shacl/), is
 
 From Sinopia Development 
 
-```@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+```
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> . 
 @prefix sh: <http://www.w3.org/ns/shacl#> . 
 @prefix sinopia: <http://sinopia.io/vocabulary/> . 
