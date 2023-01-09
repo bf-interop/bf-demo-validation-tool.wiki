@@ -107,7 +107,7 @@ conforms
 Now, we will add a bf:subtitle and run the validation again
 
 ```python
-title_graph.add((title_bnode, BF.subtitle, rdflib.URIRef("http://example.edu/2345676"))
+title_graph.add((title_bnode, BF.subtitle, rdflib.URIRef("http://example.edu/2345676")))
 conforms, result_graph, results_text = pyshacl.validate(title_graph, shacl_graph=title_shacl)
 conforms
 ```
