@@ -12,7 +12,7 @@ From Sinopia Development
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> . 
 
 <https://api.development.sinopia.io/resource/6ce22a43-fbf7-4f4f-af68-7dd45ca694ed> a sh:NodeShape ;
-    sh:targetClass bf:Title .
+    sh:targetClass bf:Title ;
     rdfs:label "BIBFRAME SHACL TitleShape"@en ;
     sinopia:hasResourceTemplate "pcc:interchange:NodeShape" ;
     sh:nodeKind sh:BlankNodeOrIRI ;
@@ -23,7 +23,7 @@ From Sinopia Development
             sh:path bf:mainTitle ],
         [ a sh:PropertyShape ;
             sh:datatype xsd:string ;
-            sh:path bf:subtitle ] ;
+            sh:path bf:subtitle ] .
     
 ```
 
